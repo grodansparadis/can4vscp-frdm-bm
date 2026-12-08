@@ -38,7 +38,7 @@
 // Default value for control register
 // bit 0,1 - Temperature
 // Bit 2 - Reserved bit
-// Bit 3 = Low alarm eanble
+// Bit 3 = Low alarm enable
 // Bit 4 = High alarm enable
 // Bit 5 = Enable TurnOn/Off
 // Bit 6 = Enable invert TurnOn/TurnOff
