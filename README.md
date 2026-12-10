@@ -39,7 +39,7 @@ C:/Freescale/KSDK_1.2.0/lib/ksdk_platform_lib/kds/<device_name></code></li>
 <a href="https://community.freescale.com/docs/DOC-103288">DOC-103288</a></li>
 </ul>
 
-![VSCP logo](http://vscp.org/images/vscp_logo.jpg)
+![VSCP logo](https://raw.githubusercontent.com/grodansparadis/vscp/master/docs/images/vscp_logo.jpg)
 
 <h2> Advantages of Kinetis for VSCP </h2>
 <ul>
