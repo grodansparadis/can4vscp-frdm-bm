@@ -7,6 +7,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- Documentation: replaced dead links
 - Corrected spelling in documentation, MDF and comments, the CAN4VSCP bus name and mailto links.
 - Changed license to MIT (93edeab)
 - update readme #2 (91cbc3d)
